@@ -1,6 +1,6 @@
 {
   "versao": "2.1",
-  "atualizado": "2026-12-29T01:39:04.115Z",
+  "atualizado": "2026-12-29T14:46:49.365Z",
   "total_estacoes": 10,
   "com_dados": 0,
   "p120_max_mm": 0,
@@ -11,5 +11,5 @@
     "SINTÉTICO": 10
   },
   "saude": "FALLBACK_SINTETICO",
-  "proximo_update": "2026-12-29T07:39:04.118Z"
+  "proximo_update": "2026-12-29T20:46:49.371Z"
 }
